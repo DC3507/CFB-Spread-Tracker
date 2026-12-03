@@ -1,30 +1,30 @@
 # CFB Spread Movement
 
-_Last updated: 2026-12-02 01:11 UTC_  
-_62356 line snapshots recorded so far._
+_Last updated: 2026-12-03 06:13 UTC_  
+_62504 line snapshots recorded so far._
 
 ## Biggest moves (opening line -> latest)
 
 | Move | Matchup | Book | Team | Open | Now |
 |-----:|---------|------|------|-----:|----:|
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | draftkings | UTSA Roadrunners | +2.5 | -7.0 |
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | draftkings | North Texas Mean Green | -2.5 | +7.0 |
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | bovada | UTSA Roadrunners | +2.5 | -7.0 |
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | bovada | North Texas Mean Green | -2.5 | +7.0 |
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | betrivers | UTSA Roadrunners | +2.0 | -7.5 |
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | betrivers | North Texas Mean Green | -2.0 | +7.5 |
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | betmgm | UTSA Roadrunners | +2.5 | -7.0 |
-| 9.5 | North Texas Mean Green @ UTSA Roadrunners | betmgm | North Texas Mean Green | -2.5 | +7.0 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | mybookieag | UTSA Roadrunners | +2.0 | -7.0 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | mybookieag | North Texas Mean Green | -2.0 | +7.0 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | lowvig | UTSA Roadrunners | +2.0 | -7.0 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | lowvig | North Texas Mean Green | -2.0 | +7.0 |
 | 9.0 | North Texas Mean Green @ UTSA Roadrunners | fanduel | UTSA Roadrunners | +2.5 | -6.5 |
 | 9.0 | North Texas Mean Green @ UTSA Roadrunners | fanduel | North Texas Mean Green | -2.5 | +6.5 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | betus | UTSA Roadrunners | +2.0 | -7.0 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | betus | North Texas Mean Green | -2.0 | +7.0 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | betonlineag | UTSA Roadrunners | +2.0 | -7.0 |
-| 9.0 | North Texas Mean Green @ UTSA Roadrunners | betonlineag | North Texas Mean Green | -2.0 | +7.0 |
+| 9.0 | North Texas Mean Green @ UTSA Roadrunners | draftkings | UTSA Roadrunners | +2.5 | -6.5 |
+| 9.0 | North Texas Mean Green @ UTSA Roadrunners | draftkings | North Texas Mean Green | -2.5 | +6.5 |
+| 9.0 | North Texas Mean Green @ UTSA Roadrunners | bovada | UTSA Roadrunners | +2.5 | -6.5 |
+| 9.0 | North Texas Mean Green @ UTSA Roadrunners | bovada | North Texas Mean Green | -2.5 | +6.5 |
+| 9.0 | North Texas Mean Green @ UTSA Roadrunners | betmgm | UTSA Roadrunners | +2.5 | -6.5 |
+| 9.0 | North Texas Mean Green @ UTSA Roadrunners | betmgm | North Texas Mean Green | -2.5 | +6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | mybookieag | UTSA Roadrunners | +2.0 | -6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | mybookieag | North Texas Mean Green | -2.0 | +6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | lowvig | UTSA Roadrunners | +2.0 | -6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | lowvig | North Texas Mean Green | -2.0 | +6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | betus | UTSA Roadrunners | +2.0 | -6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | betus | North Texas Mean Green | -2.0 | +6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | betrivers | UTSA Roadrunners | +2.0 | -6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | betrivers | North Texas Mean Green | -2.0 | +6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | betonlineag | UTSA Roadrunners | +2.0 | -6.5 |
+| 8.5 | North Texas Mean Green @ UTSA Roadrunners | betonlineag | North Texas Mean Green | -2.0 | +6.5 |
 | 8.0 | Tennessee Tech Golden Eagles @ Mississippi State Bulldogs | fanduel | Tennessee Tech Golden Eagles | +37.5 | +29.5 |
 | 8.0 | Tennessee Tech Golden Eagles @ Mississippi State Bulldogs | fanduel | Mississippi State Bulldogs | -37.5 | -29.5 |
 | 7.0 | Oregon State Beavers @ Fresno State Bulldogs | mybookieag | Oregon State Beavers | -6.0 | +1.0 |
