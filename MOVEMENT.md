@@ -1,7 +1,7 @@
 # CFB Spread Movement
 
-_Last updated: 2026-12-05 16:54 UTC_  
-_62847 line snapshots recorded so far._
+_Last updated: 2026-12-05 23:54 UTC_  
+_62877 line snapshots recorded so far._
 
 ## Biggest moves (opening line -> latest)
 
@@ -23,17 +23,17 @@ _62847 line snapshots recorded so far._
 | 7.0 | North Texas Mean Green @ UTSA Roadrunners | fanduel | North Texas Mean Green | -2.5 | +4.5 |
 | 7.0 | North Texas Mean Green @ UTSA Roadrunners | draftkings | UTSA Roadrunners | +2.5 | -4.5 |
 | 7.0 | North Texas Mean Green @ UTSA Roadrunners | draftkings | North Texas Mean Green | -2.5 | +4.5 |
-| 7.0 | North Texas Mean Green @ UTSA Roadrunners | betmgm | UTSA Roadrunners | +2.5 | -4.5 |
-| 7.0 | North Texas Mean Green @ UTSA Roadrunners | betmgm | North Texas Mean Green | -2.5 | +4.5 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | bovada | Oregon State Beavers | -5.5 | +1.0 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | bovada | Fresno State Bulldogs | +5.5 | -1.0 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | betmgm | Oregon State Beavers | -5.5 | +1.0 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | betmgm | Fresno State Bulldogs | +5.5 | -1.0 |
 | 6.5 | Oregon State Beavers @ Boise State Broncos | betrivers | Oregon State Beavers | +10.5 | +17.0 |
 | 6.5 | Oregon State Beavers @ Boise State Broncos | betrivers | Boise State Broncos | -10.5 | -17.0 |
-| 6.5 | North Texas Mean Green @ UTSA Roadrunners | mybookieag | UTSA Roadrunners | +2.0 | -4.5 |
-| 6.5 | North Texas Mean Green @ UTSA Roadrunners | mybookieag | North Texas Mean Green | -2.0 | +4.5 |
 | 6.5 | North Texas Mean Green @ UTSA Roadrunners | lowvig | UTSA Roadrunners | +2.0 | -4.5 |
 | 6.5 | North Texas Mean Green @ UTSA Roadrunners | lowvig | North Texas Mean Green | -2.0 | +4.5 |
 | 6.5 | North Texas Mean Green @ UTSA Roadrunners | bovada | UTSA Roadrunners | +2.5 | -4.0 |
 | 6.5 | North Texas Mean Green @ UTSA Roadrunners | bovada | North Texas Mean Green | -2.5 | +4.0 |
+| 6.5 | North Texas Mean Green @ UTSA Roadrunners | betus | UTSA Roadrunners | +2.0 | -4.5 |
+| 6.5 | North Texas Mean Green @ UTSA Roadrunners | betus | North Texas Mean Green | -2.0 | +4.5 |
+| 6.5 | North Texas Mean Green @ UTSA Roadrunners | betrivers | UTSA Roadrunners | +2.0 | -4.5 |
+| 6.5 | North Texas Mean Green @ UTSA Roadrunners | betrivers | North Texas Mean Green | -2.0 | +4.5 |
