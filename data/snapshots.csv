@@ -62721,3 +62721,61 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-04T20:17:49Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betrivers,UTSA Roadrunners,-5.5,-114
 2026-12-04T20:17:49Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,North Texas Mean Green,5.5,-110
 2026-12-04T20:17:49Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,UTSA Roadrunners,-5.5,-110
+2026-12-05T06:54:07Z,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,fanduel,Buffalo Bulls,7.5,-108
+2026-12-05T06:54:07Z,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,fanduel,Toledo Rockets,-7.5,-112
+2026-12-05T06:54:07Z,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,betmgm,Buffalo Bulls,7.5,-108
+2026-12-05T06:54:07Z,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,betmgm,Toledo Rockets,-7.5,-110
+2026-12-05T06:54:07Z,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,bovada,Buffalo Bulls,7.5,-108
+2026-12-05T06:54:07Z,b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,bovada,Toledo Rockets,-7.5,-112
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,draftkings,Miami Hurricanes,-3.0,-108
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,draftkings,Wake Forest Demon Deacons,3.0,-112
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betonlineag,Miami Hurricanes,-3.0,-108
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betonlineag,Wake Forest Demon Deacons,3.0,-112
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,lowvig,Miami Hurricanes,-3.0,-104
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,lowvig,Wake Forest Demon Deacons,3.0,-108
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betus,Miami Hurricanes,-3.0,-108
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betus,Wake Forest Demon Deacons,3.0,-112
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betmgm,Miami Hurricanes,-3.0,-108
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betmgm,Wake Forest Demon Deacons,3.0,-110
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betrivers,Miami Hurricanes,-3.0,-117
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,betrivers,Wake Forest Demon Deacons,3.0,-106
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,bovada,Miami Hurricanes,-3.0,-112
+2026-12-05T06:54:07Z,7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,bovada,Wake Forest Demon Deacons,3.0,-108
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,draftkings,Georgia Bulldogs,-8.5,-105
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,draftkings,Texas Longhorns,8.5,-115
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,lowvig,Georgia Bulldogs,-8.5,-106
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,lowvig,Texas Longhorns,8.5,-106
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,betonlineag,Georgia Bulldogs,-8.5,-110
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,betonlineag,Texas Longhorns,8.5,-110
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,betmgm,Georgia Bulldogs,-8.5,-105
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,betmgm,Texas Longhorns,8.5,-112
+2026-12-05T06:54:07Z,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,betrivers,Georgia Bulldogs,-8.0,-109
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,draftkings,Indiana Hoosiers,-14.0,-110
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,draftkings,UCLA Bruins,14.0,-110
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,fanduel,Indiana Hoosiers,-13.5,-115
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,fanduel,UCLA Bruins,13.5,-105
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betonlineag,Indiana Hoosiers,-14.0,-110
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betonlineag,UCLA Bruins,14.0,-110
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,lowvig,Indiana Hoosiers,-14.0,-106
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,lowvig,UCLA Bruins,14.0,-106
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betmgm,UCLA Bruins,14.0,-108
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betus,Indiana Hoosiers,-14.0,-110
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betus,UCLA Bruins,14.0,-110
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,bovada,Indiana Hoosiers,-14.0,-112
+2026-12-05T06:54:07Z,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,bovada,UCLA Bruins,14.0,-108
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,fanduel,North Texas Mean Green,4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,fanduel,UTSA Roadrunners,-4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,lowvig,North Texas Mean Green,4.5,-106
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,lowvig,UTSA Roadrunners,-4.5,-106
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betonlineag,North Texas Mean Green,4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betonlineag,UTSA Roadrunners,-4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,draftkings,North Texas Mean Green,4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,draftkings,UTSA Roadrunners,-4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betus,North Texas Mean Green,4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betus,UTSA Roadrunners,-4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betmgm,North Texas Mean Green,4.5,-108
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betmgm,UTSA Roadrunners,-4.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betrivers,North Texas Mean Green,5.5,-113
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betrivers,UTSA Roadrunners,-5.5,-110
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,North Texas Mean Green,4.5,-108
+2026-12-05T06:54:07Z,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,UTSA Roadrunners,-4.5,-112
