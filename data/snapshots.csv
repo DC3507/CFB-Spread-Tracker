@@ -63382,3 +63382,15 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-16T23:44:54Z,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,betmgm,Texas Tech Red Raiders,8.5,-110
 2026-12-16T23:44:54Z,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,bovada,Miami Hurricanes,-8.0,-110
 2026-12-16T23:44:54Z,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,bovada,Texas Tech Red Raiders,8.0,-110
+2026-12-17T04:39:31Z,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,bovada,Florida Atlantic Owls,2.5,-110
+2026-12-17T04:39:31Z,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,bovada,UConn Huskies,-2.5,-110
+2026-12-17T04:39:31Z,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,betmgm,Florida Atlantic Owls,2.5,-112
+2026-12-17T04:39:31Z,bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,betmgm,UConn Huskies,-2.5,-108
+2026-12-17T04:39:31Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,betrivers,Alabama Crimson Tide,-16.0,-120
+2026-12-17T04:39:31Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,betrivers,Cincinnati Bearcats,16.0,-117
+2026-12-17T04:39:31Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,bovada,Alabama Crimson Tide,-16.5,-110
+2026-12-17T04:39:31Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,bovada,Cincinnati Bearcats,16.5,-110
+2026-12-17T04:39:31Z,3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,betrivers,BYU Cougars,2.5,-114
+2026-12-17T04:39:31Z,3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,betrivers,Indiana Hoosiers,-2.5,-109
+2026-12-17T04:39:31Z,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,betrivers,Boise State Broncos,19.0,-112
+2026-12-17T04:39:31Z,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,betrivers,Texas Longhorns,-19.0,-110
