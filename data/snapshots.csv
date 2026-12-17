@@ -63394,3 +63394,25 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-17T04:39:31Z,3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,betrivers,Indiana Hoosiers,-2.5,-109
 2026-12-17T04:39:31Z,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,betrivers,Boise State Broncos,19.0,-112
 2026-12-17T04:39:31Z,72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,betrivers,Texas Longhorns,-19.0,-110
+2026-12-17T12:21:49Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,lowvig,Alabama Crimson Tide,-16.0,-104
+2026-12-17T12:21:49Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,lowvig,Cincinnati Bearcats,16.0,-108
+2026-12-17T12:21:49Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,betonlineag,Alabama Crimson Tide,-16.0,-108
+2026-12-17T12:21:49Z,8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,betonlineag,Cincinnati Bearcats,16.0,-112
+2026-12-17T12:21:49Z,3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,fanduel,BYU Cougars,1.5,-108
+2026-12-17T12:21:49Z,3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,fanduel,Indiana Hoosiers,-1.5,-112
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,fanduel,Iowa Hawkeyes,4.5,-115
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,fanduel,Tennessee Volunteers,-4.5,-105
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,draftkings,Iowa Hawkeyes,4.5,-115
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,draftkings,Tennessee Volunteers,-4.5,-105
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,lowvig,Iowa Hawkeyes,4.5,-111
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,lowvig,Tennessee Volunteers,-4.5,-101
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,betonlineag,Iowa Hawkeyes,4.5,-115
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,betonlineag,Tennessee Volunteers,-4.5,-105
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,betmgm,Iowa Hawkeyes,4.0,-108
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,betmgm,Tennessee Volunteers,-4.0,-110
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,bovada,Iowa Hawkeyes,4.0,-112
+2026-12-17T12:21:49Z,d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,bovada,Tennessee Volunteers,-4.0,-108
+2026-12-17T12:21:49Z,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,bovada,Miami Hurricanes,-8.5,-108
+2026-12-17T12:21:49Z,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,bovada,Texas Tech Red Raiders,8.5,-112
+2026-12-17T12:21:49Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,bovada,Appalachian State Mountaineers,-6.5,-108
+2026-12-17T12:21:49Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,bovada,Middle Tennessee Blue Raiders,6.5,-112
