@@ -1,7 +1,7 @@
 # CFB Spread Movement
 
-_Last updated: 2026-12-17 21:46 UTC_  
-_63502 line snapshots recorded so far._
+_Last updated: 2026-12-18 03:55 UTC_  
+_63540 line snapshots recorded so far._
 
 ## Biggest moves (opening line -> latest)
 
