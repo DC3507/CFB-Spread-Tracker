@@ -1,7 +1,7 @@
 # CFB Spread Movement
 
-_Last updated: 2026-12-19 11:42 UTC_  
-_63749 line snapshots recorded so far._
+_Last updated: 2026-12-19 16:46 UTC_  
+_63799 line snapshots recorded so far._
 
 ## Biggest moves (opening line -> latest)
 
@@ -9,6 +9,14 @@ _63749 line snapshots recorded so far._
 |-----:|---------|------|------|-----:|----:|
 | 8.0 | Tennessee Tech Golden Eagles @ Mississippi State Bulldogs | fanduel | Tennessee Tech Golden Eagles | +37.5 | +29.5 |
 | 8.0 | Tennessee Tech Golden Eagles @ Mississippi State Bulldogs | fanduel | Mississippi State Bulldogs | -37.5 | -29.5 |
+| 8.0 | Iowa Hawkeyes @ Tennessee Volunteers | lowvig | Tennessee Volunteers | -4.5 | +3.5 |
+| 8.0 | Iowa Hawkeyes @ Tennessee Volunteers | lowvig | Iowa Hawkeyes | +4.5 | -3.5 |
+| 8.0 | Iowa Hawkeyes @ Tennessee Volunteers | betonlineag | Tennessee Volunteers | -4.5 | +3.5 |
+| 8.0 | Iowa Hawkeyes @ Tennessee Volunteers | betonlineag | Iowa Hawkeyes | +4.5 | -3.5 |
+| 7.5 | Texas Tech Red Raiders @ Miami Hurricanes | lowvig | Texas Tech Red Raiders | +7.0 | +14.5 |
+| 7.5 | Texas Tech Red Raiders @ Miami Hurricanes | lowvig | Miami Hurricanes | -7.0 | -14.5 |
+| 7.5 | Texas Tech Red Raiders @ Miami Hurricanes | betonlineag | Texas Tech Red Raiders | +7.0 | +14.5 |
+| 7.5 | Texas Tech Red Raiders @ Miami Hurricanes | betonlineag | Miami Hurricanes | -7.0 | -14.5 |
 | 7.5 | Indiana Hoosiers @ BYU Cougars | lowvig | Indiana Hoosiers | +0.0 | +7.5 |
 | 7.5 | Indiana Hoosiers @ BYU Cougars | lowvig | BYU Cougars | +0.0 | -7.5 |
 | 7.5 | Indiana Hoosiers @ BYU Cougars | betonlineag | Indiana Hoosiers | +0.0 | +7.5 |
@@ -29,11 +37,3 @@ _63749 line snapshots recorded so far._
 | 7.0 | North Texas Mean Green @ UTSA Roadrunners | draftkings | North Texas Mean Green | -2.5 | +4.5 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | bovada | Oregon State Beavers | -5.5 | +1.0 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | bovada | Fresno State Bulldogs | +5.5 | -1.0 |
-| 6.5 | Oregon State Beavers @ Fresno State Bulldogs | betmgm | Oregon State Beavers | -5.5 | +1.0 |
-| 6.5 | Oregon State Beavers @ Fresno State Bulldogs | betmgm | Fresno State Bulldogs | +5.5 | -1.0 |
-| 6.5 | Oregon State Beavers @ Boise State Broncos | betrivers | Oregon State Beavers | +10.5 | +17.0 |
-| 6.5 | Oregon State Beavers @ Boise State Broncos | betrivers | Boise State Broncos | -10.5 | -17.0 |
-| 6.5 | North Texas Mean Green @ UTSA Roadrunners | lowvig | UTSA Roadrunners | +2.0 | -4.5 |
-| 6.5 | North Texas Mean Green @ UTSA Roadrunners | lowvig | North Texas Mean Green | -2.0 | +4.5 |
-| 6.5 | North Texas Mean Green @ UTSA Roadrunners | bovada | UTSA Roadrunners | +2.5 | -4.0 |
-| 6.5 | North Texas Mean Green @ UTSA Roadrunners | bovada | North Texas Mean Green | -2.5 | +4.0 |
