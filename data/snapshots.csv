@@ -63830,3 +63830,18 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-20T03:39:10Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betmgm,Western Michigan Broncos,13.5,-108
 2026-12-20T11:37:50Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betrivers,Appalachian State Mountaineers,-7.0,-108
 2026-12-20T11:37:50Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betrivers,Middle Tennessee Blue Raiders,7.0,-115
+2026-12-20T16:49:13Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,lowvig,Appalachian State Mountaineers,-7.0,-109
+2026-12-20T16:49:13Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,lowvig,Middle Tennessee Blue Raiders,7.0,-103
+2026-12-20T16:49:13Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betonlineag,Appalachian State Mountaineers,-7.0,-113
+2026-12-20T16:49:13Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betonlineag,Middle Tennessee Blue Raiders,7.0,-107
+2026-12-20T16:49:13Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betmgm,Appalachian State Mountaineers,-7.0,-115
+2026-12-20T16:49:13Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betmgm,Middle Tennessee Blue Raiders,7.0,-105
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betonlineag,Texas State Bobcats,-13.5,-114
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betonlineag,Western Michigan Broncos,13.5,-106
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,lowvig,Texas State Bobcats,-13.5,-113
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,lowvig,Western Michigan Broncos,13.5,101
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betrivers,Texas State Bobcats,-14.5,-108
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betrivers,Western Michigan Broncos,14.5,-115
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betus,Texas State Bobcats,-13.5,-115
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betus,Western Michigan Broncos,13.5,-105
+2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betmgm,Western Michigan Broncos,13.5,-105
