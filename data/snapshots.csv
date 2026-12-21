@@ -63847,3 +63847,13 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-20T16:49:13Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betmgm,Western Michigan Broncos,13.5,-105
 2026-12-20T21:04:43Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betrivers,Texas State Bobcats,-13.5,-114
 2026-12-20T21:04:43Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betrivers,Western Michigan Broncos,13.5,-108
+2026-12-21T03:56:25Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,fanduel,Appalachian State Mountaineers,-6.5,-120
+2026-12-21T03:56:25Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,fanduel,Middle Tennessee Blue Raiders,6.5,100
+2026-12-21T03:56:25Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,draftkings,Appalachian State Mountaineers,-7.0,-110
+2026-12-21T03:56:25Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,draftkings,Middle Tennessee Blue Raiders,7.0,-110
+2026-12-21T03:56:25Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betmgm,Appalachian State Mountaineers,-7.0,-108
+2026-12-21T03:56:25Z,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,betmgm,Middle Tennessee Blue Raiders,7.0,-110
+2026-12-21T03:56:25Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betrivers,Texas State Bobcats,-14.5,-108
+2026-12-21T03:56:25Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,betrivers,Western Michigan Broncos,14.5,-115
+2026-12-21T03:56:25Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,bovada,Texas State Bobcats,-14.0,-105
+2026-12-21T03:56:25Z,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,bovada,Western Michigan Broncos,14.0,-115
