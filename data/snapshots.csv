@@ -64217,3 +64217,84 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-22T13:28:46Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betmgm,North Carolina Tar Heels,-6.5,-110
 2026-12-22T13:28:46Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,fanduel,Arizona Wildcats,-5.5,-108
 2026-12-22T13:28:46Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,fanduel,Duke Blue Devils,5.5,-112
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,fanduel,Arizona State Sun Devils,9.5,-105
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,fanduel,Washington Huskies,-9.5,-115
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,betonlineag,Arizona State Sun Devils,9.5,-113
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,betonlineag,Washington Huskies,-9.5,-107
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,lowvig,Arizona State Sun Devils,9.5,-109
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,lowvig,Washington Huskies,-9.5,-103
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,betrivers,Arizona State Sun Devils,10.0,-109
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,betrivers,Washington Huskies,-10.0,-113
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,betus,Arizona State Sun Devils,9.5,-115
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,betus,Washington Huskies,-9.5,-105
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,bovada,Arizona State Sun Devils,9.0,-108
+2026-12-22T22:44:04Z,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,bovada,Washington Huskies,-9.0,-112
+2026-12-22T22:44:04Z,f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,betrivers,Jacksonville State Gamecocks,2.5,-105
+2026-12-22T22:44:04Z,f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,betrivers,Louisiana Ragin Cajuns,-2.5,-120
+2026-12-22T22:44:04Z,f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,betmgm,Jacksonville State Gamecocks,3.0,-108
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,fanduel,Air Force Falcons,-9.5,-120
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,fanduel,UTSA Roadrunners,9.5,100
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,lowvig,Air Force Falcons,-10.0,-107
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,lowvig,UTSA Roadrunners,10.0,-105
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,bovada,Air Force Falcons,-10.0,-110
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,bovada,UTSA Roadrunners,10.0,-110
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,betrivers,Air Force Falcons,-9.5,-112
+2026-12-22T22:44:04Z,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,betrivers,UTSA Roadrunners,9.5,-112
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,fanduel,Oregon State Beavers,-1.5,-114
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,fanduel,Stanford Cardinal,1.5,-106
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betonlineag,Oregon State Beavers,-1.0,-115
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betonlineag,Stanford Cardinal,1.0,-105
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,lowvig,Oregon State Beavers,-1.0,-111
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,lowvig,Stanford Cardinal,1.0,-101
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betus,Oregon State Beavers,-1.0,-115
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betus,Stanford Cardinal,1.0,-105
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,draftkings,Oregon State Beavers,-1.5,-108
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,draftkings,Stanford Cardinal,1.5,-112
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betrivers,Oregon State Beavers,-1.0,-114
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betrivers,Stanford Cardinal,1.0,-109
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betmgm,Oregon State Beavers,-1.5,-110
+2026-12-22T22:44:04Z,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,betmgm,Stanford Cardinal,1.5,-108
+2026-12-22T22:44:04Z,33c9688a56ae6199caaa2686d405f3c6,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,fanduel,Liberty Flames,-3.5,-106
+2026-12-22T22:44:04Z,33c9688a56ae6199caaa2686d405f3c6,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,fanduel,New Mexico Lobos,3.5,-114
+2026-12-22T22:44:04Z,33c9688a56ae6199caaa2686d405f3c6,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,betrivers,Liberty Flames,-3.5,-106
+2026-12-22T22:44:04Z,33c9688a56ae6199caaa2686d405f3c6,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,betrivers,New Mexico Lobos,3.5,-118
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,fanduel,Tulane Green Wave,1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,fanduel,Wyoming Cowboys,-1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,lowvig,Tulane Green Wave,1.5,-106
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,lowvig,Wyoming Cowboys,-1.5,-106
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betonlineag,Tulane Green Wave,1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betonlineag,Wyoming Cowboys,-1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betus,Tulane Green Wave,1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betus,Wyoming Cowboys,-1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,bovada,Tulane Green Wave,1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,bovada,Wyoming Cowboys,-1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,draftkings,Tulane Green Wave,1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,draftkings,Wyoming Cowboys,-1.5,-110
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betrivers,Tulane Green Wave,2.5,-122
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betrivers,Wyoming Cowboys,-2.5,100
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betmgm,Tulane Green Wave,1.5,-108
+2026-12-22T22:44:04Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betmgm,Wyoming Cowboys,-1.5,-110
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,lowvig,San Diego State Aztecs,2.5,-101
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,lowvig,UNLV Rebels,-2.5,-111
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betonlineag,San Diego State Aztecs,2.5,-105
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betonlineag,UNLV Rebels,-2.5,-115
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betus,San Diego State Aztecs,2.5,-105
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betus,UNLV Rebels,-2.5,-115
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,bovada,San Diego State Aztecs,2.5,-105
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,bovada,UNLV Rebels,-2.5,-115
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,draftkings,San Diego State Aztecs,2.5,-102
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,draftkings,UNLV Rebels,-2.5,-118
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betmgm,San Diego State Aztecs,2.5,-102
+2026-12-22T22:44:04Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betmgm,UNLV Rebels,-2.5,-115
+2026-12-22T22:44:04Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betmgm,Northwestern Wildcats,-2.5,-108
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,lowvig,James Madison Dukes,-4.5,-111
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,lowvig,Pittsburgh Panthers,4.5,-101
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betonlineag,James Madison Dukes,-4.5,-115
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betonlineag,Pittsburgh Panthers,4.5,-105
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betus,James Madison Dukes,-4.5,-115
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betus,Pittsburgh Panthers,4.5,-105
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betmgm,James Madison Dukes,-5.0,-108
+2026-12-22T22:44:04Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betmgm,Pittsburgh Panthers,5.0,-110
+2026-12-22T22:44:04Z,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Central Michigan Chippewas,Marshall Thundering Herd,betmgm,Marshall Thundering Herd,-3.5,-110
+2026-12-22T22:44:04Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Arizona Wildcats,-4.5,-112
+2026-12-22T22:44:04Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Duke Blue Devils,4.5,-108
