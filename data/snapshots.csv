@@ -64464,3 +64464,26 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-23T22:33:52Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betrivers,Virginia Tech Hokies,-2.5,-109
 2026-12-23T22:33:52Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,bovada,Army Black Knights,2.0,-110
 2026-12-23T22:33:52Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,bovada,Virginia Tech Hokies,-2.0,-110
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,lowvig,Tulane Green Wave,1.0,-111
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,lowvig,Wyoming Cowboys,-1.0,-101
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betonlineag,Tulane Green Wave,1.0,-115
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betonlineag,Wyoming Cowboys,-1.0,-105
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,bovada,Tulane Green Wave,1.0,-110
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,bovada,Wyoming Cowboys,-1.0,-110
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,draftkings,Tulane Green Wave,1.5,-115
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,draftkings,Wyoming Cowboys,-1.5,-105
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betrivers,Tulane Green Wave,1.5,-114
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betrivers,Wyoming Cowboys,-1.5,-108
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betmgm,Tulane Green Wave,1.0,-108
+2026-12-24T04:52:17Z,1d8ed3ff037e6fa3ff36d672ef0468ee,2026-12-24T19:30:00Z,Tulane Green Wave,Wyoming Cowboys,betmgm,Wyoming Cowboys,-1.0,-110
+2026-12-24T04:52:17Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,bovada,San Diego State Aztecs,3.0,-105
+2026-12-24T04:52:17Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,bovada,UNLV Rebels,-3.0,-115
+2026-12-24T04:52:17Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betrivers,San Diego State Aztecs,3.0,-107
+2026-12-24T04:52:17Z,6fd97de30fbff4a569670f4fd117c34f,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,betrivers,UNLV Rebels,-3.0,-117
+2026-12-24T04:52:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betmgm,Northwestern Wildcats,-2.5,-112
+2026-12-24T04:52:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betmgm,Virginia Cavaliers,2.5,-105
+2026-12-24T04:52:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betmgm,North Carolina Tar Heels,-6.5,-112
+2026-12-24T04:52:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,bovada,Minnesota Golden Gophers,3.0,-105
+2026-12-24T04:52:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,bovada,UCF Knights,-3.0,-115
+2026-12-24T04:52:17Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Arizona Wildcats,-5.0,-112
+2026-12-24T04:52:17Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Duke Blue Devils,5.0,-108
