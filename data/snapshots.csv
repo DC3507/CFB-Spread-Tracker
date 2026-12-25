@@ -64633,3 +64633,31 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-24T22:28:38Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,draftkings,Duke Blue Devils,5.5,-105
 2026-12-24T22:28:38Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betmgm,Arizona Wildcats,-6.0,-110
 2026-12-24T22:28:38Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betmgm,Duke Blue Devils,6.0,-108
+2026-12-25T04:38:31Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betus,Northwestern Wildcats,-2.5,-120
+2026-12-25T04:38:31Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betus,Virginia Cavaliers,2.5,100
+2026-12-25T04:38:31Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betmgm,Northwestern Wildcats,-2.5,-110
+2026-12-25T04:38:31Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betmgm,Virginia Cavaliers,2.5,-108
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,bovada,James Madison Dukes,-5.5,-112
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,bovada,Pittsburgh Panthers,5.5,-108
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,draftkings,James Madison Dukes,-5.5,-110
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,draftkings,Pittsburgh Panthers,5.5,-110
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betrivers,James Madison Dukes,-5.5,-110
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betrivers,Pittsburgh Panthers,5.5,-113
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betmgm,James Madison Dukes,-5.5,-108
+2026-12-25T04:38:31Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betmgm,Pittsburgh Panthers,5.5,-110
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,lowvig,Illinois Fighting Illini,7.0,-106
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,lowvig,North Carolina Tar Heels,-7.0,-106
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betonlineag,Illinois Fighting Illini,7.0,-110
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betonlineag,North Carolina Tar Heels,-7.0,-110
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betus,Illinois Fighting Illini,7.0,-110
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betus,North Carolina Tar Heels,-7.0,-110
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,bovada,Illinois Fighting Illini,7.0,-108
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,bovada,North Carolina Tar Heels,-7.0,-112
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,draftkings,Illinois Fighting Illini,7.0,-110
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,draftkings,North Carolina Tar Heels,-7.0,-110
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betmgm,Illinois Fighting Illini,7.0,-108
+2026-12-25T04:38:31Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betmgm,North Carolina Tar Heels,-7.0,-110
+2026-12-25T04:38:31Z,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Central Michigan Chippewas,Marshall Thundering Herd,bovada,Central Michigan Chippewas,3.5,-108
+2026-12-25T04:38:31Z,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Central Michigan Chippewas,Marshall Thundering Herd,bovada,Marshall Thundering Herd,-3.5,-112
+2026-12-25T04:38:31Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Arizona Wildcats,-6.0,-112
+2026-12-25T04:38:31Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Duke Blue Devils,6.0,-108
