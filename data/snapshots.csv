@@ -64945,3 +64945,37 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-26T18:41:55Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,draftkings,Duke Blue Devils,6.5,-110
 2026-12-26T18:41:55Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betmgm,Arizona Wildcats,-6.5,-110
 2026-12-26T18:41:55Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betmgm,Duke Blue Devils,6.5,-108
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,fanduel,Minnesota Golden Gophers,3.5,-120
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,fanduel,UCF Knights,-3.5,100
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,lowvig,Minnesota Golden Gophers,3.0,-102
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,lowvig,UCF Knights,-3.0,-110
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betonlineag,Minnesota Golden Gophers,3.0,-104
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betonlineag,UCF Knights,-3.0,-116
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betus,Minnesota Golden Gophers,3.0,-110
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betus,UCF Knights,-3.0,-110
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,bovada,Minnesota Golden Gophers,3.0,-112
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,bovada,UCF Knights,-3.0,-108
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,draftkings,Minnesota Golden Gophers,3.0,-105
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,draftkings,UCF Knights,-3.0,-115
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betrivers,Minnesota Golden Gophers,3.5,-115
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betrivers,UCF Knights,-3.5,-108
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betmgm,Minnesota Golden Gophers,3.0,-102
+2026-12-26T23:28:30Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betmgm,UCF Knights,-3.0,-118
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,lowvig,Army Black Knights,1.5,-103
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,lowvig,Virginia Tech Hokies,-1.5,-109
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betonlineag,Army Black Knights,1.5,-107
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betonlineag,Virginia Tech Hokies,-1.5,-113
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betus,Army Black Knights,1.5,-110
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betus,Virginia Tech Hokies,-1.5,-110
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,draftkings,Army Black Knights,1.5,-110
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,draftkings,Virginia Tech Hokies,-1.5,-110
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betmgm,Army Black Knights,1.5,-108
+2026-12-26T23:28:30Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betmgm,Virginia Tech Hokies,-1.5,-110
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,lowvig,Arizona Wildcats,-6.5,-111
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,lowvig,Duke Blue Devils,6.5,-101
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betonlineag,Arizona Wildcats,-6.5,-115
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betonlineag,Duke Blue Devils,6.5,-105
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Arizona Wildcats,-6.5,-112
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,bovada,Duke Blue Devils,6.5,-108
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betrivers,Arizona Wildcats,-6.5,-112
+2026-12-26T23:28:30Z,300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,betrivers,Duke Blue Devils,6.5,-110
