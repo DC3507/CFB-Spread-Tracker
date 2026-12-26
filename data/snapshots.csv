@@ -64811,3 +64811,61 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-26T05:14:44Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,bovada,UCF Knights,-3.5,-108
 2026-12-26T05:14:44Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,draftkings,Minnesota Golden Gophers,3.5,-110
 2026-12-26T05:14:44Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,draftkings,UCF Knights,-3.5,-110
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,lowvig,Northwestern Wildcats,-3.0,-106
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,lowvig,Virginia Cavaliers,3.0,-106
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betonlineag,Northwestern Wildcats,-3.0,-110
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betonlineag,Virginia Cavaliers,3.0,-110
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betus,Northwestern Wildcats,-2.5,-115
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betus,Virginia Cavaliers,2.5,-105
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,bovada,Northwestern Wildcats,-3.0,-108
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,bovada,Virginia Cavaliers,3.0,-112
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,draftkings,Northwestern Wildcats,-3.0,-108
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,draftkings,Virginia Cavaliers,3.0,-112
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betmgm,Northwestern Wildcats,-3.0,-108
+2026-12-26T12:41:17Z,e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virginia Cavaliers,betmgm,Virginia Cavaliers,3.0,-110
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,fanduel,James Madison Dukes,-7.5,-104
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,fanduel,Pittsburgh Panthers,7.5,-116
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,lowvig,James Madison Dukes,-7.5,-103
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,lowvig,Pittsburgh Panthers,7.5,-109
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betonlineag,James Madison Dukes,-7.5,-110
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betonlineag,Pittsburgh Panthers,7.5,-110
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betus,James Madison Dukes,-7.5,-110
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betus,Pittsburgh Panthers,7.5,-110
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,bovada,James Madison Dukes,-7.5,-105
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,bovada,Pittsburgh Panthers,7.5,-115
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,draftkings,James Madison Dukes,-7.0,-118
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,draftkings,Pittsburgh Panthers,7.0,-102
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betrivers,James Madison Dukes,-6.5,-115
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betrivers,Pittsburgh Panthers,6.5,-107
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betmgm,James Madison Dukes,-7.5,-105
+2026-12-26T12:41:17Z,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,betmgm,Pittsburgh Panthers,7.5,-115
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,fanduel,Illinois Fighting Illini,7.5,-116
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,fanduel,North Carolina Tar Heels,-7.5,-104
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,bovada,Illinois Fighting Illini,7.5,-110
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,bovada,North Carolina Tar Heels,-7.5,-110
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,draftkings,Illinois Fighting Illini,7.5,-112
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,draftkings,North Carolina Tar Heels,-7.5,-108
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betrivers,Illinois Fighting Illini,7.0,-109
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betrivers,North Carolina Tar Heels,-7.0,-114
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betmgm,Illinois Fighting Illini,7.5,-110
+2026-12-26T12:41:17Z,81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,betmgm,North Carolina Tar Heels,-7.5,-108
+2026-12-26T12:41:17Z,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Central Michigan Chippewas,Marshall Thundering Herd,draftkings,Central Michigan Chippewas,4.0,-110
+2026-12-26T12:41:17Z,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Central Michigan Chippewas,Marshall Thundering Herd,draftkings,Marshall Thundering Herd,-4.0,-110
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,fanduel,Minnesota Golden Gophers,3.5,-110
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,fanduel,UCF Knights,-3.5,-110
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,lowvig,Minnesota Golden Gophers,3.5,-101
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,lowvig,UCF Knights,-3.5,-111
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betonlineag,Minnesota Golden Gophers,3.5,-105
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betonlineag,UCF Knights,-3.5,-115
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,bovada,Minnesota Golden Gophers,3.5,-108
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,bovada,UCF Knights,-3.5,-112
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betrivers,Minnesota Golden Gophers,3.5,-108
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betrivers,UCF Knights,-3.5,-114
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betmgm,Minnesota Golden Gophers,3.5,-108
+2026-12-26T12:41:17Z,91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,betmgm,UCF Knights,-3.5,-110
+2026-12-26T12:41:17Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,lowvig,Army Black Knights,2.0,-110
+2026-12-26T12:41:17Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,lowvig,Virginia Tech Hokies,-2.0,-102
+2026-12-26T12:41:17Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betonlineag,Army Black Knights,2.0,-114
+2026-12-26T12:41:17Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betonlineag,Virginia Tech Hokies,-2.0,-106
+2026-12-26T12:41:17Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betmgm,Army Black Knights,2.0,-110
+2026-12-26T12:41:17Z,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,betmgm,Virginia Tech Hokies,-2.0,-108
