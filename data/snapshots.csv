@@ -65999,3 +65999,74 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2026-12-31T13:53:21Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betrivers,Oklahoma Sooners,-2.5,-113
 2026-12-31T13:53:21Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betrivers,Wisconsin Badgers,2.5,-110
 2026-12-31T13:53:21Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betmgm,Oklahoma Sooners,-2.5,-112
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,fanduel,Baylor Bears,3.5,-110
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,fanduel,Missouri Tigers,-3.5,-110
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,lowvig,Baylor Bears,3.5,-114
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,lowvig,Missouri Tigers,-3.5,102
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betonlineag,Baylor Bears,3.5,-118
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betonlineag,Missouri Tigers,-3.5,-102
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betus,Baylor Bears,3.5,-115
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betus,Missouri Tigers,-3.5,-105
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,bovada,Baylor Bears,3.5,-112
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,bovada,Missouri Tigers,-3.5,-108
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,draftkings,Baylor Bears,3.5,-115
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,draftkings,Missouri Tigers,-3.5,-105
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betrivers,Baylor Bears,3.5,-121
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betrivers,Missouri Tigers,-3.5,-104
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betmgm,Baylor Bears,3.5,-112
+2026-12-31T23:09:02Z,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,betmgm,Missouri Tigers,-3.5,-105
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,draftkings,Iowa Hawkeyes,10.5,-115
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,draftkings,Notre Dame Fighting Irish,-10.5,-105
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,bovada,Iowa Hawkeyes,10.0,-108
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,bovada,Notre Dame Fighting Irish,-10.0,-112
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,betrivers,Iowa Hawkeyes,10.0,-113
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,betrivers,Notre Dame Fighting Irish,-10.0,-109
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,betmgm,Iowa Hawkeyes,10.0,-108
+2026-12-31T23:09:02Z,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,betmgm,Notre Dame Fighting Irish,-10.0,-110
+2026-12-31T23:09:02Z,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,betonlineag,BYU Cougars,17.5,-115
+2026-12-31T23:09:02Z,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,betonlineag,Georgia Bulldogs,-17.5,-105
+2026-12-31T23:09:02Z,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,lowvig,BYU Cougars,17.5,-111
+2026-12-31T23:09:02Z,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,lowvig,Georgia Bulldogs,-17.5,-101
+2026-12-31T23:09:02Z,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,betrivers,BYU Cougars,17.0,-110
+2026-12-31T23:09:02Z,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,betrivers,Georgia Bulldogs,-17.0,-112
+2026-12-31T23:09:02Z,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,fanduel,Texas Longhorns,-3.5,-105
+2026-12-31T23:09:02Z,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,fanduel,Wake Forest Demon Deacons,3.5,-115
+2026-12-31T23:09:02Z,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,betrivers,Texas Longhorns,-4.0,-110
+2026-12-31T23:09:02Z,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,betrivers,Wake Forest Demon Deacons,4.0,-113
+2026-12-31T23:09:02Z,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,betmgm,Wake Forest Demon Deacons,3.5,-115
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,fanduel,Oklahoma Sooners,-2.5,-105
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,fanduel,Wisconsin Badgers,2.5,-115
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betonlineag,Oklahoma Sooners,-2.5,-110
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betonlineag,Wisconsin Badgers,2.5,-110
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,lowvig,Oklahoma Sooners,-2.5,-106
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,lowvig,Wisconsin Badgers,2.5,-106
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betus,Oklahoma Sooners,-2.5,-110
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betus,Wisconsin Badgers,2.5,-110
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,bovada,Oklahoma Sooners,-2.0,-110
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,bovada,Wisconsin Badgers,2.0,-110
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betmgm,Oklahoma Sooners,-2.5,-108
+2026-12-31T23:09:02Z,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,betmgm,Wisconsin Badgers,2.5,-110
+2026-12-31T23:09:02Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,fanduel,Louisiana Tech Bulldogs,11.5,-114
+2026-12-31T23:09:02Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,fanduel,Memphis Tigers,-11.5,-106
+2026-12-31T23:09:02Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,bovada,Louisiana Tech Bulldogs,10.5,-108
+2026-12-31T23:09:02Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,bovada,Memphis Tigers,-10.5,-112
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betonlineag,North Dakota State Bison,-10.0,-112
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betonlineag,Ohio Bobcats,10.0,-108
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,lowvig,North Dakota State Bison,-10.0,-108
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,lowvig,Ohio Bobcats,10.0,-104
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,bovada,North Dakota State Bison,-10.0,-112
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,bovada,Ohio Bobcats,10.0,-108
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,draftkings,North Dakota State Bison,-10.0,-110
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,draftkings,Ohio Bobcats,10.0,-110
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betrivers,North Dakota State Bison,-10.5,-115
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betrivers,Ohio Bobcats,10.5,-108
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betmgm,North Dakota State Bison,-10.0,-108
+2026-12-31T23:09:02Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betmgm,Ohio Bobcats,10.0,-110
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,fanduel,Iowa State Cyclones,6.5,100
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,fanduel,LSU Tigers,-6.5,-120
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,betonlineag,Iowa State Cyclones,7.0,-115
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,betonlineag,LSU Tigers,-7.0,-105
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,lowvig,Iowa State Cyclones,7.0,-111
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,lowvig,LSU Tigers,-7.0,-101
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,betus,Iowa State Cyclones,7.0,-115
+2026-12-31T23:09:02Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,betus,LSU Tigers,-7.0,-105
