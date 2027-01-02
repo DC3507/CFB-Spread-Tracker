@@ -66327,3 +66327,60 @@ timestamp_utc,game_id,commence_time,home_team,away_team,bookmaker,team,spread,pr
 2027-01-02T13:17:09Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betus,LSU Tigers,-6.5,-110
 2027-01-02T13:17:09Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,bovada,Iowa State Cyclones,6.5,-108
 2027-01-02T13:17:09Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,bovada,LSU Tigers,-6.5,-112
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,fanduel,Louisiana Tech Bulldogs,16.5,-106
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,fanduel,Memphis Tigers,-16.5,-114
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betonlineag,Louisiana Tech Bulldogs,17.0,-111
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betonlineag,Memphis Tigers,-17.0,-109
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,lowvig,Louisiana Tech Bulldogs,17.0,-107
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,lowvig,Memphis Tigers,-17.0,-105
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betus,Louisiana Tech Bulldogs,17.0,-110
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betus,Memphis Tigers,-17.0,-110
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,bovada,Louisiana Tech Bulldogs,17.0,-110
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,bovada,Memphis Tigers,-17.0,-110
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,draftkings,Louisiana Tech Bulldogs,16.5,-105
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,draftkings,Memphis Tigers,-16.5,-115
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betrivers,Louisiana Tech Bulldogs,16.5,-110
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betrivers,Memphis Tigers,-16.5,-112
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betmgm,Louisiana Tech Bulldogs,17.0,-108
+2027-01-02T19:16:04Z,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,betmgm,Memphis Tigers,-17.0,-110
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,betonlineag,Texas Longhorns,-3.0,-115
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,betonlineag,Wake Forest Demon Deacons,3.0,-105
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,lowvig,Texas Longhorns,-3.0,-111
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,lowvig,Wake Forest Demon Deacons,3.0,-101
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,fanduel,Texas Longhorns,-3.5,-104
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,fanduel,Wake Forest Demon Deacons,3.5,-116
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,bovada,Texas Longhorns,-3.0,-115
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,bovada,Wake Forest Demon Deacons,3.0,-105
+2027-01-02T19:16:04Z,5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,betrivers,Wake Forest Demon Deacons,3.0,-104
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,fanduel,North Dakota State Bison,-7.5,-110
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,fanduel,Ohio Bobcats,7.5,-110
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betonlineag,North Dakota State Bison,-7.0,-115
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betonlineag,Ohio Bobcats,7.0,-105
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,lowvig,North Dakota State Bison,-7.0,-115
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,lowvig,Ohio Bobcats,7.0,103
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betus,North Dakota State Bison,-7.0,-115
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betus,Ohio Bobcats,7.0,-105
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,bovada,North Dakota State Bison,-7.0,-117
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,bovada,Ohio Bobcats,7.0,-103
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,draftkings,North Dakota State Bison,-7.0,-118
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,draftkings,Ohio Bobcats,7.0,-102
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betrivers,North Dakota State Bison,-7.5,-108
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betrivers,Ohio Bobcats,7.5,-115
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betmgm,North Dakota State Bison,-7.5,-105
+2027-01-02T19:16:04Z,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,betmgm,Ohio Bobcats,7.5,-112
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,fanduel,Iowa State Cyclones,3.5,-115
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,fanduel,LSU Tigers,-3.5,-105
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betonlineag,Iowa State Cyclones,3.0,-103
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betonlineag,LSU Tigers,-3.0,-117
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,lowvig,Iowa State Cyclones,3.0,105
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,lowvig,LSU Tigers,-3.0,-117
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betus,Iowa State Cyclones,3.0,100
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betus,LSU Tigers,-3.0,-120
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,bovada,Iowa State Cyclones,3.5,-120
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,bovada,LSU Tigers,-3.5,100
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,draftkings,Iowa State Cyclones,3.5,-118
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,draftkings,LSU Tigers,-3.5,-102
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betrivers,Iowa State Cyclones,3.5,-117
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betrivers,LSU Tigers,-3.5,-107
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betmgm,Iowa State Cyclones,3.5,-120
+2027-01-02T19:16:04Z,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,betmgm,LSU Tigers,-3.5,100

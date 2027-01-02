@@ -1,7 +1,7 @@
 # CFB Spread Movement
 
-_Last updated: 2027-01-02 13:17 UTC_  
-_66328 line snapshots recorded so far._
+_Last updated: 2027-01-02 19:16 UTC_  
+_66385 line snapshots recorded so far._
 
 ## Biggest moves (opening line -> latest)
 
@@ -31,9 +31,9 @@ _66328 line snapshots recorded so far._
 | 7.0 | North Texas Mean Green @ UTSA Roadrunners | fanduel | North Texas Mean Green | -2.5 | +4.5 |
 | 7.0 | North Texas Mean Green @ UTSA Roadrunners | draftkings | UTSA Roadrunners | +2.5 | -4.5 |
 | 7.0 | North Texas Mean Green @ UTSA Roadrunners | draftkings | North Texas Mean Green | -2.5 | +4.5 |
+| 7.0 | Memphis Tigers @ Louisiana Tech Bulldogs | bovada | Memphis Tigers | -10.0 | -17.0 |
+| 7.0 | Memphis Tigers @ Louisiana Tech Bulldogs | bovada | Louisiana Tech Bulldogs | +10.0 | +17.0 |
+| 7.0 | Memphis Tigers @ Louisiana Tech Bulldogs | betus | Memphis Tigers | -10.0 | -17.0 |
+| 7.0 | Memphis Tigers @ Louisiana Tech Bulldogs | betus | Louisiana Tech Bulldogs | +10.0 | +17.0 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | bovada | Oregon State Beavers | -5.5 | +1.0 |
 | 6.5 | Oregon State Beavers @ Fresno State Bulldogs | bovada | Fresno State Bulldogs | +5.5 | -1.0 |
-| 6.5 | Oregon State Beavers @ Fresno State Bulldogs | betmgm | Oregon State Beavers | -5.5 | +1.0 |
-| 6.5 | Oregon State Beavers @ Fresno State Bulldogs | betmgm | Fresno State Bulldogs | +5.5 | -1.0 |
-| 6.5 | Oregon State Beavers @ Boise State Broncos | betrivers | Oregon State Beavers | +10.5 | +17.0 |
-| 6.5 | Oregon State Beavers @ Boise State Broncos | betrivers | Boise State Broncos | -10.5 | -17.0 |
